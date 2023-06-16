@@ -5,11 +5,27 @@
 
 O nosso projeto foi dividido em 5 Actives que tem um resumo do famoso jogo de celular Pou, é um jogo simples que possui muita coisa envolvida além de ser um clássico que possui varios minigames e funcionalidades diferentes.
 as 5 Actives são:
-Menu
-Sobre o jogo
-Roupas/costumização
-jogos
-Quintal
+
+
+* Menu
+
+
+* Sobre o jogo
+
+
+
+* Roupas/costumização
+
+
+
+* jogos
+
+
+
+* Quintal
+
+
+
 ![1](https://github.com/SophiadeA/Android/assets/101647284/ee36c5f3-f3b4-4ff1-b01c-7e8c096b4e0a)
 
 
