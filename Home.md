@@ -38,3 +38,7 @@ Foi utilizada para as transições de tela através dos buttons usando o método
 ## Intent Explisita:
 
 Foi utilizado para chamar o Facebook, Instagram, Twitter e loja oficial encontrado no próprio jogo, além de colocar a comunidade brasileira do pou, todos em images buttons usando o OnClickListener.
+
+
+
+[Video](https://drive.google.com/file/d/12SxkkfyD_c3h3AsKRSczh0dbwy11uDNg/view?usp=drive_link)
